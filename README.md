@@ -25,6 +25,7 @@ Two things to know:
 | Solved (IST) | Problem | Language |
 | --- | --- | --- |
 <!-- log -->
+| 2026-12-01 13:32 IST | [Longest Consecutive Sequence](https://leetcode.com/problems/longest-consecutive-sequence/) | cpp |
 | 2026-11-30 21:35 IST | [3Sum](https://leetcode.com/problems/3sum/) | cpp |
 | 2026-11-28 19:11 IST | [Longest Consecutive Sequence](https://leetcode.com/problems/longest-consecutive-sequence/) | cpp |
 | 2026-11-27 13:58 IST | [Majority Element II](https://leetcode.com/problems/majority-element-ii/) | cpp |
