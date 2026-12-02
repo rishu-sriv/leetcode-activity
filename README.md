@@ -25,6 +25,7 @@ Two things to know:
 | Solved (IST) | Problem | Language |
 | --- | --- | --- |
 <!-- log -->
+| 2026-12-02 13:57 IST | [Trapping Rain Water](https://leetcode.com/problems/trapping-rain-water/) | cpp |
 | 2026-12-02 13:05 IST | [Container With Most Water](https://leetcode.com/problems/container-with-most-water/) | cpp |
 | 2026-12-01 22:55 IST | [3Sum](https://leetcode.com/problems/3sum/) | cpp |
 | 2026-12-01 13:32 IST | [Longest Consecutive Sequence](https://leetcode.com/problems/longest-consecutive-sequence/) | cpp |
