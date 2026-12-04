@@ -25,6 +25,7 @@ Two things to know:
 | Solved (IST) | Problem | Language |
 | --- | --- | --- |
 <!-- log -->
+| 2026-12-04 14:10 IST | [Rearrange Array Elements by Sign](https://leetcode.com/problems/rearrange-array-elements-by-sign/) | cpp |
 | 2026-12-03 16:23 IST | [Best Time to Buy and Sell Stock](https://leetcode.com/problems/best-time-to-buy-and-sell-stock/) | cpp |
 | 2026-12-02 13:57 IST | [Trapping Rain Water](https://leetcode.com/problems/trapping-rain-water/) | cpp |
 | 2026-12-02 13:05 IST | [Container With Most Water](https://leetcode.com/problems/container-with-most-water/) | cpp |
