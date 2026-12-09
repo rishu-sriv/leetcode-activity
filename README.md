@@ -25,6 +25,7 @@ Two things to know:
 | Solved (IST) | Problem | Language |
 | --- | --- | --- |
 <!-- log -->
+| 2026-12-09 22:49 IST | [Maximum Product Subarray](https://leetcode.com/problems/maximum-product-subarray/) | cpp |
 | 2026-12-07 22:50 IST | [Maximum Subarray](https://leetcode.com/problems/maximum-subarray/) | cpp |
 | 2026-12-05 23:11 IST | [Subarray Sum Equals K](https://leetcode.com/problems/subarray-sum-equals-k/) | cpp |
 | 2026-12-05 23:11 IST | [Subarray Sum Equals K](https://leetcode.com/problems/subarray-sum-equals-k/) | cpp |
