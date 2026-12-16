@@ -25,6 +25,7 @@ Two things to know:
 | Solved (IST) | Problem | Language |
 | --- | --- | --- |
 <!-- log -->
+| 2026-12-16 23:00 IST | [4Sum](https://leetcode.com/problems/4sum/) | cpp |
 | 2026-12-16 20:34 IST | [4Sum](https://leetcode.com/problems/4sum/) | cpp |
 | 2026-12-15 21:57 IST | [Product of Array Except Self](https://leetcode.com/problems/product-of-array-except-self/) | cpp |
 | 2026-12-15 21:57 IST | [Product of Array Except Self](https://leetcode.com/problems/product-of-array-except-self/) | cpp |
