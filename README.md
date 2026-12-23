@@ -25,6 +25,7 @@ Two things to know:
 | Solved (IST) | Problem | Language |
 | --- | --- | --- |
 <!-- log -->
+| 2026-12-23 22:15 IST | [Search in Rotated Sorted Array](https://leetcode.com/problems/search-in-rotated-sorted-array/) | cpp |
 | 2026-12-23 21:36 IST | [Binary Search](https://leetcode.com/problems/binary-search/) | cpp |
 | 2026-12-17 17:42 IST | [Merge Sorted Array](https://leetcode.com/problems/merge-sorted-array/) | cpp |
 | 2026-12-17 16:56 IST | [Merge Intervals](https://leetcode.com/problems/merge-intervals/) | cpp |
