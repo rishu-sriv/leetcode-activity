@@ -25,6 +25,7 @@ Two things to know:
 | Solved (IST) | Problem | Language |
 | --- | --- | --- |
 <!-- log -->
+| 2026-12-28 14:12 IST | [Concatenation of Array](https://leetcode.com/problems/concatenation-of-array/) | cpp |
 | 2026-12-28 14:08 IST | [Concatenation of Array](https://leetcode.com/problems/concatenation-of-array/) | cpp |
 | 2026-12-23 22:15 IST | [Search in Rotated Sorted Array](https://leetcode.com/problems/search-in-rotated-sorted-array/) | cpp |
 | 2026-12-23 21:36 IST | [Binary Search](https://leetcode.com/problems/binary-search/) | cpp |
