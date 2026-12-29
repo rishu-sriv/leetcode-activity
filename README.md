@@ -25,6 +25,7 @@ Two things to know:
 | Solved (IST) | Problem | Language |
 | --- | --- | --- |
 <!-- log -->
+| 2026-12-29 13:46 IST | [Contains Duplicate](https://leetcode.com/problems/contains-duplicate/) | cpp |
 | 2026-12-29 13:42 IST | [Contains Duplicate](https://leetcode.com/problems/contains-duplicate/) | cpp |
 | 2026-12-28 14:12 IST | [Concatenation of Array](https://leetcode.com/problems/concatenation-of-array/) | cpp |
 | 2026-12-28 14:08 IST | [Concatenation of Array](https://leetcode.com/problems/concatenation-of-array/) | cpp |
