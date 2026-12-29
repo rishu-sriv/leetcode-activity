@@ -26,6 +26,7 @@ Two things to know:
 | --- | --- | --- |
 <!-- log -->
 | 2026-12-29 13:48 IST | [Valid Anagram](https://leetcode.com/problems/valid-anagram/) | cpp |
+| 2026-12-29 13:48 IST | [Valid Anagram](https://leetcode.com/problems/valid-anagram/) | cpp |
 | 2026-12-29 13:46 IST | [Contains Duplicate](https://leetcode.com/problems/contains-duplicate/) | cpp |
 | 2026-12-29 13:46 IST | [Contains Duplicate](https://leetcode.com/problems/contains-duplicate/) | cpp |
 | 2026-12-29 13:42 IST | [Contains Duplicate](https://leetcode.com/problems/contains-duplicate/) | cpp |
