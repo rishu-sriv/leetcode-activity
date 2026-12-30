@@ -25,6 +25,7 @@ Two things to know:
 | Solved (IST) | Problem | Language |
 | --- | --- | --- |
 <!-- log -->
+| 2026-12-30 22:36 IST | [Longest Common Prefix](https://leetcode.com/problems/longest-common-prefix/) | cpp |
 | 2026-12-29 21:19 IST | [Container With Most Water](https://leetcode.com/problems/container-with-most-water/) | cpp |
 | 2026-12-29 14:03 IST | [Two Sum](https://leetcode.com/problems/two-sum/) | cpp |
 | 2026-12-29 13:54 IST | [Valid Anagram](https://leetcode.com/problems/valid-anagram/) | cpp |
